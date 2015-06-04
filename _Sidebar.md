@@ -1,0 +1,7 @@
+* [Exploring the MailService Plugin](https://github.com/ColdBox/cbox-mailservices/wiki/Exploring-the-MailService-Plugin)
+    * [Mail Settings](https://github.com/ColdBox/cbox-mailservices/wiki/Mail-Settings)
+        * [Available Protocols](https://github.com/ColdBox/cbox-mailservices/wiki/Available-Protocols)
+            * [FileProtocol Properties](https://github.com/ColdBox/cbox-mailservices/wiki/FileProtocol-Properties)
+            * [PostmarkProtocol Properties](https://github.com/ColdBox/cbox-mailservices/wiki/PostmarkProtocol-Properties)
+    * [newMail](https://github.com/ColdBox/cbox-mailservices/wiki/newMail)
+    * [send](https://github.com/ColdBox/cbox-mailservices/wiki/send-Returns)
