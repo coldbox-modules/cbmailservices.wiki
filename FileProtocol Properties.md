@@ -6,7 +6,7 @@
 
 mail.Settings={
     
-    ```javascript
+```javascript
     protocol = {
     class = "coldbox.system.core.mail.protocols.FileProtocol",
     properties = {

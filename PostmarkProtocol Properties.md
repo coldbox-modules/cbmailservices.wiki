@@ -3,7 +3,7 @@
 | APIKey | string | true | --- | The postmark API key needed to send email out |
 
 mailSettings={
-    ```javascript
+```javascript
     protocol = {
     class = "coldbox.system.core.mail.protocols.PostmarkProtocol",
     properties = {
