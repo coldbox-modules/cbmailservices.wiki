@@ -26,3 +26,5 @@ protocol = {
     }
 }
 ```
+
+The `CFMailProtocol` properties are the same as the `cfmail` tag, you can view them here http://cfdocs.org/cfmail
