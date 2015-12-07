@@ -12,5 +12,6 @@ mail.Settings={
     properties = {
         filePath = "mailspool"
     }
+  }
 }
 ```
