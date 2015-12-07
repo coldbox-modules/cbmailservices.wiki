@@ -2,6 +2,5 @@
 * [Available Protocols](https://github.com/ColdBox/cbox-mailservices/wiki/Available-Protocols)
   * [FileProtocol Properties](https://github.com/ColdBox/cbox-mailservices/wiki/FileProtocol-Properties)
   * [PostmarkProtocol Properties](https://github.com/ColdBox/cbox-mailservices/wiki/PostmarkProtocol-Properties)
-* [newMail](https://github.com/ColdBox/cbox-mailservices/wiki/newMail)
-* [send](https://github.com/ColdBox/cbox-mailservices/wiki/send)
+* [Usage](https://github.com/ColdBox/cbox-mailservices/wiki/send)
 * [Custom Protocols](https://github.com/ColdBox/cbox-mailservices/wiki/Custom-Protocols)
