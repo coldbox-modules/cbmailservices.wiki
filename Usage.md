@@ -1,24 +1,70 @@
-Send an email payload. Returns a struct: *[error:boolean,errorArray:array]*
+## Models
+The module will register a `mailService@cbmailservices` in WireBox that you can leverage for usage.  The main functions of usage are `newMail()` to retrieve a new mail payload object and `send()` to send the payload out.
 
-## Returns
+### Simple Example
 
-* 
-    This function returns *struct*
+```js
+// build mail and send
+var oMail = getInstance( "mailService@cbmailservices" )
+    .newMail( to="email@email.com",
+              subject="Mail Services Rock",
+              bodyTokens={ user="Luis", product="ColdBox", link=event.buildLink( 'home' )} );
 
-## Arguments
+// Set a Body
+oMail.setBody("
+    <p>Dear @user@,</p>
+    <p>Thank you for downloading @product@, have a great day!</p>
+    <p><a href='@link@'>@link@</a></p> 
+");
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| mail | coldbox.system.beans.Mail | Yes | --- | The mail payload to send. |
+//send it
+var results = mailService.send( oMail );
+```
 
-## Examples
+## `newMail()`
 
-```javascript
+You can pass any argument to the `newMail()` method and it will be treated as a property of the Mail payload object (`cbmailservices.models.Mail`).  
+
+## `send( required mail )`
+
+The `send()` method will require a mail payload object and return a struct of information to you.  This struct will contains the following keys:
+
+```js
+{
+	error : boolean, // if the mail was sent or not
+	errorArray :  array // An array of messages with diagnostic information
+}
+```
+
+### Body Tokens
+
+The mail services allows you to set replacement markers in the body of your mail payload by using the default `@token@` syntax.  You can change the token marker in your settings if you like.  This will allow you to do dynamic body replacements by just passing a `bodyTokens` structure to your mail payload object:
+
+```js
+// setup a new payload with body tokens
+var oMail = getInstance( "mailService@cbmailservices" )
+    .newMail( 
+    	to 			= "email@email.com",
+    	subject 	= "Mail Services Rock",
+    	bodyTokens 	= { user="Luis", product="ColdBox", link=event.buildLink( 'home' )} 
+    );
+
+// Set a Body with token markers
+oMail.setBody("
+    <p>Dear @user@,</p>
+    <p>Thank you for downloading @product@, have a great day!</p>
+    <p><a href='@link@'>@link@</a></p> 
+");
+```
+
+### More Examples
+
+```js
 // Used by the email layout to render this e-mail's view
 rc.emailView = 'Reports/email/scheduledReport';
 
 // Create a new mail object
-local.Email = MailService.newMail(
+local.Email = mailService.newMail(
      from       = getSetting('sendEmailFrom')
     ,to     = arrayToList(local.emailTo)
     ,subject    = 'Scheduled Report: ' & scheduledReport);
@@ -49,10 +95,5 @@ if (!local.reportEmpty) {
 }
 
 // Send the email. MailResult is a boolean.
-local.mailResult = MailService.send(local.Email);
+local.mailResult = mailService.send(local.Email);
 ```
-
-
-#### Related Information from the ColdBox Community
-
-* [ColdBox 3 MailService Blog Post](http://www.aliaspooryorik.com/blog/index.cfm/e/posts.details/post/282) by John Whish [Sep 13, 2010]
