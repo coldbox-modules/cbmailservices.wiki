@@ -1,4 +1,4 @@
-##Mail Protocols
+## Mail Protocols
 
 The mail services can send mail via different protocols.  The available protocols are:
 
