@@ -1,4 +1,4 @@
-#WELCOME TO THE COLDBOX MAILSERVICES MODULE
+# WELCOME TO THE COLDBOX MAILSERVICES MODULE
 
 The ColdBox Mail services module will allow you to send email the OO way in 
 multiple protocols for many environments.  The supported protocols are:
@@ -9,14 +9,14 @@ multiple protocols for many environments.  The supported protocols are:
 
 You can easily add your own mail protocols by building upon our standards.
 
-##LICENSE
+## LICENSE
 Apache License, Version 2.0.
 
-##IMPORTANT LINKS
+## IMPORTANT LINKS
 - https://github.com/ColdBox/cbox-mailservices
 - http://forgebox.io/view/cbmailservices
 
-##SYSTEM REQUIREMENTS
+## SYSTEM REQUIREMENTS
 - Lucee 4.5+
 - Railo 4+ (Deprecated)
 - ColdFusion 9+
